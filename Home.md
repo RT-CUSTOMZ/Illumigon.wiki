@@ -104,4 +104,4 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 </p>
 
 1. Je eine Ecke und zwei Seitenteile mit zwei gewinkelten 5-poligen Stiftleisten in die Löt-Schablone einsetzen und alle 20 Pins festlöten.
-
+2. Für die restlichen 2 Seiten wiederholen. Dabei darauf achten, dass das Dreieck danach flach aufliegt und nicht verwunden oder verzogen ist.
