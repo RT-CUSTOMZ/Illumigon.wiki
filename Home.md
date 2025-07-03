@@ -76,3 +76,15 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 | 3D-Druck       |             | Deckel u.  |                          | 3      | [GitHub](https://github.com/RT-CUSTOMZ/Illumigon/blob/V4/STLs/Deckel_unten%20v49.stl) |
 | 3D-Druck       |             | Deckel m.  |                          | 3      | [GitHub](https://github.com/RT-CUSTOMZ/Illumigon/blob/V4/STLs/Deckel_mitte%20v45.stl) |
 | 3D-Druck       |             | Verbinder  |                          | 2      | [GitHub](https://github.com/RT-CUSTOMZ/Illumigon/blob/V4/STLs/Verbinder%20v9.stl) |
+
+## 🔧 Zusammenbau
+
+Schritt 1: Seitenteile vorbereiten
+
+![Seite v8](https://github.com/user-attachments/assets/b814581a-106f-4cbe-b001-87dd797049d8)
+
+1. Je Teilnehmer 30 LED-Streifen (für 10 Panels) auf 10cm (2 Segmente) Länge zuschneiden.ACHTUNG!!! Der Schnitt muss gerade und genau mittig durch die Lötpads verlaufen.
+2. Die selbstklebenden LED-Streifen mittig zwischen die Lötpads auf die Platinen kleben.
+3. Lötbrücken von den 6 Pads der LED-Streifen auf die Platine herstellen. Darauf achten,das kein Kurzschluss zwischen den Datenleitungen (DI, DO) und GND entsteht.
+
+
