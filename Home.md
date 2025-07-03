@@ -79,12 +79,29 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 
 ## 🔧 Zusammenbau
 
-Schritt 1: Seitenteile vorbereiten
+### Schritt 1: Seitenteile vorbereiten
 
-![Seite v8](https://github.com/user-attachments/assets/b814581a-106f-4cbe-b001-87dd797049d8)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b814581a-106f-4cbe-b001-87dd797049d8" alt="Seite v8" height="400"/>
+</p>
 
 1. Je Teilnehmer 30 LED-Streifen (für 10 Panels) auf 10cm (2 Segmente) Länge zuschneiden.ACHTUNG!!! Der Schnitt muss gerade und genau mittig durch die Lötpads verlaufen.
 2. Die selbstklebenden LED-Streifen mittig zwischen die Lötpads auf die Platinen kleben.
 3. Lötbrücken von den 6 Pads der LED-Streifen auf die Platine herstellen. Darauf achten,das kein Kurzschluss zwischen den Datenleitungen (DI, DO) und GND entsteht.
 
+### Schritt 2: Ecken vorbereiten
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e187c16d-550b-4bdd-97fd-40b140c8ed0a" alt="Seite v8" height="400"/>
+</p>
+
+1. Die 2x3-Stiftleiste einlöten. Die korrekte Orientierung beachten (Bauteile auf der Seite mit dem Bestückungsdruck).
+
+### Schritt 3: Dreiecke verbinden
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/94a64cd7-1844-4cee-a971-7c06472c1d7e" alt="Seite v8" height="400"/>
+</p>
+
+1. Je eine Ecke und zwei Seitenteile mit zwei gewinkelten 5-poligen Stiftleisten in die Löt-Schablone einsetzen und alle 20 Pins festlöten.
 
