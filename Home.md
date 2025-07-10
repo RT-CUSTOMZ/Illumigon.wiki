@@ -99,9 +99,26 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 
 ### Schritt 3: Dreiecke verbinden
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/94a64cd7-1844-4cee-a971-7c06472c1d7e" alt="Seite v8" height="400"/>
-</p>
+<center><table>
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/94a64cd7-1844-4cee-a971-7c06472c1d7e" alt="Seite v8" height="400"/>
+    </td>
+    <td>
+      <img height="400" alt="Ecke_2" src="https://github.com/user-attachments/assets/169f0a4b-0652-42ac-8297-69db481a48ff"/>
+    </td>
+  </tr>
+</table>
 
 1. Je eine Ecke und zwei Seitenteile mit zwei gewinkelten 5-poligen Stiftleisten in die Löt-Schablone einsetzen und alle 20 Pins festlöten.
 2. Für die restlichen 2 Seiten wiederholen. Dabei darauf achten, dass das Dreieck danach flach aufliegt und nicht verwunden oder verzogen ist.
+
+### Schritt 4: Lötjumper setzen
+
+1. Je Panel müssen bei einer Ecke die beiden Master-Lötjumper (JPM1 & 2) und bei den anderen beiden der Slave-Lötjumper (JPS3) überbrückt werden.
+
+<p align="center">
+  <img height="400" alt="Jumper" src="https://github.com/user-attachments/assets/4acc73a4-00e2-45a6-9591-0093d48f9c96" />
+</p>
+
+### Schritt 5: 
