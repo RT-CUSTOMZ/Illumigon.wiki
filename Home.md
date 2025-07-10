@@ -102,10 +102,10 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 <center><table>
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/94a64cd7-1844-4cee-a971-7c06472c1d7e" alt="Seite v8" height="400"/>
+      <img src="https://github.com/user-attachments/assets/94a64cd7-1844-4cee-a971-7c06472c1d7e" height="400"/>
     </td>
     <td>
-      <img height="400" alt="Ecke_2" src="https://github.com/user-attachments/assets/169f0a4b-0652-42ac-8297-69db481a48ff"/>
+      <img src="https://github.com/user-attachments/assets/169f0a4b-0652-42ac-8297-69db481a48ff" height="400"/>
     </td>
   </tr>
 </table>
