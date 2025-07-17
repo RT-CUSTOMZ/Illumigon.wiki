@@ -153,4 +153,13 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 1. Die Panels werden mithilfe der kleinen 3D-gedruckten Verbinderstücke aneinander befestigt.
 2. Hierzu bei zwei Panels jeweils zwei "Ecke oben" von Hand oder mithilfe eines Schraubenziehers abhebeln (vorsichtig vorgehen um die Schnappverschlüsse nicht abzubrechen).
 3. Die beiden Panels so aneinander legen, dass die Ecken ohne "Deckel" sich berühren. Zwei Verbinder in die entstehende schwalbenschwanzförmige  Aussparung einlegen.
+
+<p align="center">
+  <img height="400" alt="Panels_verbinden" src="https://github.com/user-attachments/assets/e6f91496-3ff8-4419-9649-18499601e935" />
+</p>
+
 4. Um die elektrische Verbindung zwischen den Panels herzustellen, die PCB-Verbinder an einer der beiden Ecken einstecken. Die Richtung des Datensignals kann über die Steckjumpen auf der Unterseite der PCB-Verbinder konfiguriert werden. Die Übertragungsrichtung geht von der Seite ohne Jumper zu der Seite mit Jumper (s. Pfeile). Um alle Panels miteinander zu verbinden müssen die PCB-Verbinder so konfiguriert und gesteckt werden, dass vom Panel mit dem Controller ausgehend eine lange Kette ohne Gabelungen oder Rückführungen entsteht.
+
+<p align="center">
+  <img height="400" alt="Verbinder" src="https://github.com/user-attachments/assets/b164c5d1-ba5d-4053-8f8b-9d9504df64a5" />
+</p>
