@@ -87,7 +87,7 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 
 1. Je Teilnehmer 30 LED-Streifen (für 10 Panels) auf 10cm (2 Segmente) Länge zuschneiden.ACHTUNG!!! Der Schnitt muss gerade und genau mittig durch die Lötpads verlaufen.
 2. Die selbstklebenden LED-Streifen mittig zwischen die Lötpads auf die Platinen kleben.
-3. Lötbrücken von den 6 Pads der LED-Streifen auf die Platine herstellen. Darauf achten,das kein Kurzschluss zwischen den Datenleitungen (DI, DO) und GND entsteht.
+3. Lötbrücken von den 6 Pads der LED-Streifen auf die Platine herstellen. Darauf achten, dass kein Kurzschluss zwischen den Datenleitungen (DI, DO) und GND entsteht. Hierzu am besten die Pads auf dem LED-Streifen und die Pads auf dem PCB verzinnen und dann mit dem Lötkolben mit streichenden Bewegungen und ggf. etwas zusätzlich Lötzinn verbinden.
 
 ### Schritt 2: Ecken vorbereiten
 
@@ -111,7 +111,7 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
 </table>
 
 1. Je eine Ecke und zwei Seitenteile mit zwei gewinkelten 5-poligen Stiftleisten in die Löt-Schablone einsetzen und alle 20 Pins festlöten.
-2. Für die restlichen 2 Seiten wiederholen. Dabei darauf achten, dass das Dreieck danach flach aufliegt und nicht verwunden oder verzogen ist.
+2. Für die restlichen 2 Seiten wiederholen. Dabei darauf achten, dass das Dreieck danach flach aufliegt und nicht verzogen ist.
 
 ### Schritt 4: Lötjumper setzen
 
@@ -121,4 +121,36 @@ Die modularen smarten Leuchtpanels mit Wifi-Konnektivität, die Ihr auf der Camp
   <img height="400" alt="Jumper" src="https://github.com/user-attachments/assets/4acc73a4-00e2-45a6-9591-0093d48f9c96" />
 </p>
 
-### Schritt 5: 
+### Schritt 5: Endmontage
+
+1. An die drei Ecken des Panels von unten jeweils eine 3D-gedruckte "Ecke unten" stecken.
+2. Das Lichtleitpanel von oben einsetzen; es sollte an allen Seiten am Silikondiffuser der LED-Streifen anliegen.
+
+<p align="center">
+  <img height="400" alt="Endmontage_1" src="https://github.com/user-attachments/assets/7b7ebf62-84f4-4d6b-8340-8e2584b6616c" />
+</p>
+
+3. Die "Ecken mitte" einsetzen. Die 2 Nasen am Lichtleitpanel sollten genau in die Aussparungen der "Ecke mitte" passen.
+
+<p align="center">
+  <img height="400" alt="Endmontage_2" src="https://github.com/user-attachments/assets/c0c08c2b-c1cc-43c2-904b-bb80d4f78b8a" />
+</p>
+
+4. Von der Rückseite die Ø3x10 Senkkopfschraube einschrauben. Dabei die beiden 3D-Druckteile zusammengedrückt halten.
+
+<p align="center">
+  <img height="400" alt="Endmontage_3" src="https://github.com/user-attachments/assets/3d11bbeb-2372-48d8-b552-830753e37c17" />
+</p>
+
+5. Den matten Diffusor aufsetzen und die 3 "Ecke oben" mit den Schnappverschlüssen eindrücken. Die zwei Nasen im Diffusor sollten in die Aussparungen in der "Ecke oben" einrasten.
+
+<p align="center">
+  <img height="400" alt="Endmontage_4" src="https://github.com/user-attachments/assets/864062d2-5b40-4d46-b342-dcf2048ba962" />
+</p>
+
+### Schritt 6: Panels zusammenstecken
+
+1. Die Panels werden mithilfe der kleinen 3D-gedruckten Verbinderstücke aneinander befestigt.
+2. Hierzu bei zwei Panels jeweils zwei "Ecke oben" von Hand oder mithilfe eines Schraubenziehers abhebeln (vorsichtig vorgehen um die Schnappverschlüsse nicht abzubrechen).
+3. Die beiden Panels so aneinander legen, dass die Ecken ohne "Deckel" sich berühren. Zwei Verbinder in die entstehende schwalbenschwanzförmige  Aussparung einlegen.
+4. Um die elektrische Verbindung zwischen den Panels herzustellen, die PCB-Verbinder an einer der beiden Ecken einstecken. Die Richtung des Datensignals kann über die Steckjumpen auf der Unterseite der PCB-Verbinder konfiguriert werden. Die Übertragungsrichtung geht von der Seite ohne Jumper zu der Seite mit Jumper (s. Pfeile). Um alle Panels miteinander zu verbinden müssen die PCB-Verbinder so konfiguriert und gesteckt werden, dass vom Panel mit dem Controller ausgehend eine lange Kette ohne Gabelungen oder Rückführungen entsteht.
